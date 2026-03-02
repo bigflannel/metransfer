@@ -1,0 +1,64 @@
+.wp-block-metransfer-transfer-editor {
+	padding: 1em;
+	border: 1px dashed currentColor;
+	border-radius: 4px;
+}
+
+/* Lock the submit buttons block: only one button, no adding more. */
+.wp-block-metransfer-transfer-editor .metransfer-submit-buttons .block-list-appender {
+	display: none;
+}
+
+/* Annotated area (note + recipient field): border in editor only; Send button sits below. */
+.wp-block-metransfer-transfer-editor .metransfer-recipient-annotated {
+	border: 1px solid #ccc;
+	padding: 16px;
+	background: #f9f9f9;
+	border-radius: 4px;
+	margin-bottom: 1em;
+}
+
+.wp-block-metransfer-transfer-editor .metransfer-recipient-note {
+	font-size: 12px;
+	color: #757575;
+	margin: 0 0 12px 0;
+}
+
+/* Verification gate (visitors): light grey box like recipient, editable note and fields. */
+.wp-block-metransfer-transfer-editor .metransfer-gate-block {
+	border: 1px solid #ccc;
+	padding: 16px;
+	background: #f9f9f9;
+	border-radius: 4px;
+	margin-bottom: 1em;
+}
+
+/* Editor-only note (when gate is shown); same small grey style as recipient note; hidden on front. */
+.wp-block-metransfer-transfer-editor .metransfer-gate-block .metransfer-gate-editor-note {
+	font-size: 12px !important;
+	color: #757575 !important;
+	margin: 0 0 12px 0 !important;
+}
+
+/* On-page notification (editor-only): same box as gate/recipient; hidden on front. */
+.wp-block-metransfer-transfer-editor .metransfer-notification-editor {
+	border: 1px solid #ccc;
+	padding: 16px;
+	background: #f9f9f9;
+	border-radius: 4px;
+	margin-bottom: 1em;
+}
+
+.wp-block-metransfer-transfer-editor .metransfer-notification-editor-note {
+	font-size: 12px !important;
+	color: #757575 !important;
+	margin: 0 0 12px 0 !important;
+}
+
+.wp-block-metransfer-transfer-editor .metransfer-notification-placeholder {
+	color: #757575 !important;
+	font-size: 1em;
+	font-weight: 600;
+	margin: 0 0 0.5em 0 !important;
+}
+

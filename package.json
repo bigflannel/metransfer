@@ -1,0 +1,21 @@
+{
+  "name": "metransfer",
+  "version": "1.0.4",
+  "description": "File transfer block for WordPress",
+  "scripts": {
+    "build": "wp-scripts build && cp src/style-index.css build/",
+    "start": "wp-scripts start",
+    "packages-update": "wp-scripts packages-update",
+    "plugin-zip": "wp-scripts plugin-zip",
+    "release": "npm run build && npm run plugin-zip"
+  },
+  "files": [
+    "metransfer.php",
+    "readme.txt",
+    "includes",
+    "build"
+  ],
+  "devDependencies": {
+    "@wordpress/scripts": "^27.0.0"
+  }
+}

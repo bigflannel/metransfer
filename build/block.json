@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "metransfer/transfer",
+  "title": "MeTransfer",
+  "category": "widgets",
+  "icon": "upload",
+  "description": "Send files to a recipient (admin) or drop files to notify the site admin (visitors).",
+  "keywords": [
+    "transfer",
+    "upload",
+    "file"
+  ],
+  "textdomain": "metransfer",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "attributes": {
+    "notificationEmails": {
+      "type": "string",
+      "default": ""
+    },
+    "messageSuccessSent": {
+      "type": "string",
+      "default": ""
+    },
+    "messageSuccessReceived": {
+      "type": "string",
+      "default": ""
+    },
+    "messageErrorNoFiles": {
+      "type": "string",
+      "default": ""
+    },
+    "messageErrorNoEmail": {
+      "type": "string",
+      "default": ""
+    },
+    "messageErrorGeneric": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ]
+  }
+}

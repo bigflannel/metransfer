@@ -1,0 +1,216 @@
+.wp-block-metransfer-transfer {
+	max-width: 100%;
+	margin: 1em 0;
+}
+
+/* Two-column layout: heading, then row 1 (drop zone | file list), then row 2 (details | recipient + send). */
+.wp-block-metransfer-transfer .metransfer-layout {
+	display: flex;
+	flex-direction: column;
+	gap: 0;
+}
+
+.wp-block-metransfer-transfer .metransfer-layout .wp-block-columns {
+	margin: 0;
+}
+
+/* Verification gate (visitors): spacing only; background/border are editor-only (editor.css). */
+.wp-block-metransfer-transfer .metransfer-gate-block {
+	margin: 1em 0;
+}
+
+.wp-block-metransfer-transfer .metransfer-gate-block .metransfer-gate-code-step {
+	margin-top: 1em;
+}
+
+/* Space after heading. */
+.wp-block-metransfer-transfer .metransfer-layout > .wp-block-columns:first-of-type {
+	margin-top: 1em;
+}
+
+/* 1em margin between the two rows (drop zone row and details row). */
+.wp-block-metransfer-transfer .metransfer-layout .wp-block-columns + .wp-block-columns {
+	margin-top: 1em;
+}
+
+.wp-block-metransfer-transfer .metransfer-layout .wp-block-column {
+	margin-bottom: 0;
+}
+
+.wp-block-metransfer-transfer .metransfer-file-list-container {
+	min-height: 2em;
+}
+
+/* Field (label + input) when fields are replaced from paragraph pairs; label/input are direct children of .metransfer-field. */
+.wp-block-metransfer-transfer .metransfer-field,
+.wp-block-metransfer-transfer .metransfer-recipient-column {
+	width: 100%;
+	min-width: 0;
+}
+
+.wp-block-metransfer-transfer .metransfer-field {
+	margin-bottom: 1em;
+}
+
+.wp-block-metransfer-transfer .metransfer-field > label {
+	display: block;
+	width: 100%;
+	margin-bottom: 0.25em;
+	font-weight: 600;
+}
+
+/* Input wrapper (placeholder paragraph replacement) and inputs/textarea: full width. */
+.wp-block-metransfer-transfer .metransfer-field > div:last-child {
+	width: 100%;
+	min-width: 0;
+	box-sizing: border-box;
+}
+
+.wp-block-metransfer-transfer .metransfer-field input,
+.wp-block-metransfer-transfer .metransfer-field textarea {
+	width: 100%;
+	max-width: 100%;
+	min-width: 0;
+	padding: 0.5em;
+	box-sizing: border-box;
+}
+
+.wp-block-metransfer-transfer .metransfer-field textarea {
+	resize: vertical;
+	min-height: 3em;
+}
+
+/* Recipient email: wrapper and input full width (right column). */
+.wp-block-metransfer-transfer .metransfer-recipient-annotated {
+	width: 100%;
+	min-width: 0;
+}
+
+.wp-block-metransfer-transfer .metransfer-field-recipient,
+.wp-block-metransfer-transfer .metransfer-field-recipient > input,
+.wp-block-metransfer-transfer .metransfer-recipient-email {
+	width: 100%;
+	max-width: 100%;
+	min-width: 0;
+	box-sizing: border-box;
+}
+
+/* Standalone dropzone (fallback when no group). */
+.metransfer-dropzone:not(.wp-block-group) {
+	border: 2px dashed #ccc;
+	border-radius: 8px;
+	padding: 2em;
+	text-align: center;
+	transition: border-color 0.2s, background 0.2s;
+}
+
+/* Group block as dropzone: clickable, keep block’s own padding/border/background. */
+.wp-block-group.metransfer-dropzone.metransfer-dropzone-interactive {
+	cursor: pointer;
+	transition: box-shadow 0.2s, background-color 0.2s;
+}
+
+.metransfer-dropzone.dragover {
+	border-color: #2271b1;
+	background: #f0f6fc;
+}
+
+.wp-block-group.metransfer-dropzone.dragover {
+	box-shadow: inset 0 0 0 2px #2271b1;
+	background-color: #f0f6fc;
+}
+
+.metransfer-dropzone input[type="file"] {
+	position: absolute;
+	width: 0;
+	height: 0;
+	opacity: 0;
+	pointer-events: none;
+}
+
+.metransfer-details {
+	margin-top: 1em;
+}
+
+.metransfer-details label {
+	display: block;
+	margin-top: 0.5em;
+	margin-bottom: 0.25em;
+	font-weight: 600;
+}
+
+.metransfer-details label:first-child {
+	margin-top: 0;
+}
+
+.metransfer-details input[type="text"],
+.metransfer-details input[type="email"],
+.metransfer-details textarea {
+	width: 100%;
+	max-width: 100%;
+	min-width: 0;
+	padding: 0.5em;
+	box-sizing: border-box;
+}
+
+.metransfer-details textarea {
+	resize: vertical;
+	min-height: 3em;
+}
+
+.metransfer-details label.metransfer-recipient-label {
+	margin-top: 1em;
+}
+
+.metransfer-actions {
+	margin-top: 1em;
+}
+
+.metransfer-actions button {
+	margin-right: 0.5em;
+}
+
+/* On-page notification (after submit): when reusing .metransfer-notification-editor block. */
+.wp-block-metransfer-transfer .metransfer-notification-editor {
+	margin: 1em 0;
+}
+
+/* On-page notification (after submit or inline): no box or border. */
+.wp-block-metransfer-transfer .metransfer-message {
+	margin: 1em 0;
+}
+
+.wp-block-metransfer-transfer .metransfer-message.metransfer-message-heading {
+	margin-top: 0;
+	margin-bottom: 0;
+	font-size: 1.25em;
+	font-weight: 600;
+}
+
+.metransfer-file-list {
+	list-style: none;
+	margin: 0.5em 0 0;
+	padding: 0;
+	padding-left: 0;
+}
+
+.metransfer-file-list li {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+	margin: 0.25em 0;
+}
+
+.metransfer-file-list .name {
+	flex: 1;
+}
+
+.metransfer-file-list .remove {
+	display: inline-block;
+	cursor: pointer;
+	color: inherit;
+	border: 2px solid currentColor;
+	padding: 0 0.35em;
+	line-height: 1;
+	font-size: 1em;
+}
